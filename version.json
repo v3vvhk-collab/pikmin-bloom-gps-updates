@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.4.1",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.1/PikminBloomGPS-v1.4.1.apk",
-  "notes": "效能優化：地圖唔再無謂重畫、廣告 SDK 唔再常駐；保安修復：移除明文 IP 定位、更新只接受 GitHub HTTPS。"
+  "versionCode": 8,
+  "versionName": "1.4.2",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.2/PikminBloomGPS-v1.4.2.apk",
+  "notes": "地圖載入一次，位置郁超過約 5 米先更新標記，路線／目的地有變先重畫。"
 }
