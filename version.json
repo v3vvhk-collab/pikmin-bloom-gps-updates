@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3.0",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.3.0/PikminBloomGPS-v1.3.0.apk",
-  "notes": "修復彈返轉頭／背景失效／還原後加點／清路線；真實位置、真實行路、來回種花、步數同步、花園風美化同效能優化。"
+  "versionCode": 5,
+  "versionName": "1.3.1",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.3.1/PikminBloomGPS-v1.3.1.apk",
+  "notes": "收藏庫保留 36 個收藏；長撳「收藏庫」可匯出／匯入收藏備份。"
 }
