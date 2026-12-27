@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.4.2",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.2/PikminBloomGPS-v1.4.2.apk",
-  "notes": "地圖載入一次，位置郁超過約 5 米先更新標記，路線／目的地有變先重畫。"
+  "versionCode": 9,
+  "versionName": "1.4.3",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.3/PikminBloomGPS-v1.4.3.apk",
+  "notes": "每次開 App 自動檢查更新，有新版彈窗，可揀立即更新或下次更新；設定頁唔再需要檢查更新掣。"
 }
