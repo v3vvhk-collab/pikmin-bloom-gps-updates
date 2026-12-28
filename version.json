@@ -1,6 +1,6 @@
 {
-  "versionCode": 15,
-  "versionName": "1.4.9",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.9/PikminBloomGPS-v1.4.9.apk",
-  "notes": "App 名稱改為「懶豬出走」。"
+  "versionCode": 16,
+  "versionName": "1.5.0",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.0/PikminBloomGPS-v1.5.0.apk",
+  "notes": "步數寫入改用 pikmin-android-tools 嘅方法：activelyRecorded + 每條記錄獨立 ID + 寫入後驗證。"
 }
