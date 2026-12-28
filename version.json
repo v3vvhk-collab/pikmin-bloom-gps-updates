@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.4.4",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.4/PikminBloomGPS-v1.4.4.apk",
-  "notes": "移除試用剩餘日數；步數每 15 秒同步並顯示結果；縮短太長文字，修正走位。"
+  "versionCode": 11,
+  "versionName": "1.4.5",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.5/PikminBloomGPS-v1.4.5.apk",
+  "notes": "設定頁顯示今日 Health Connect 總步數、本次模擬步數同已同步步數。"
 }
