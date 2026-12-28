@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "1.4.5",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.5/PikminBloomGPS-v1.4.5.apk",
-  "notes": "設定頁顯示今日 Health Connect 總步數、本次模擬步數同已同步步數。"
+  "versionCode": 12,
+  "versionName": "1.4.6",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.6/PikminBloomGPS-v1.4.6.apk",
+  "notes": "花式種花：心形／星形／花形／圓形／螺旋，三種大小；種花預設速度 18.8；狀態字縮細修正走位。"
 }
