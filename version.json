@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.4.6",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.6/PikminBloomGPS-v1.4.6.apk",
-  "notes": "花式種花：心形／星形／花形／圓形／螺旋，三種大小；種花預設速度 18.8；狀態字縮細修正走位。"
+  "versionCode": 13,
+  "versionName": "1.4.7",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.4.7/PikminBloomGPS-v1.4.7.apk",
+  "notes": "App 名稱改為「步行助手」，Health Connect 來源顯示低調啲。"
 }
