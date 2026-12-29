@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "1.5.3",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.3/PikminBloomGPS-v1.5.3.apk",
-  "notes": "步數上限預設每日隨機10000-12000；刪步數教學＋直達Health Connect。"
+  "versionCode": 20,
+  "versionName": "1.5.4",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.4/PikminBloomGPS-v1.5.4.apk",
+  "notes": "強制更新：有新版必須安裝，唔更新一直彈更新畫面。"
 }
