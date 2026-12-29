@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "versionName": "1.5.5",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.5/PikminBloomGPS-v1.5.5.apk",
-  "notes": "全 App 用字改為台灣用語。"
+  "versionCode": 22,
+  "versionName": "1.5.6",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.6/PikminBloomGPS-v1.5.6.apk",
+  "notes": "新年懶豬 Logo；隨機亂走避開走過的路，種花不重複。"
 }
