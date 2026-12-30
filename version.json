@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "versionName": "1.5.7",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.7/PikminBloomGPS-v1.5.7.apk",
-  "notes": "隨機亂走預設18.8速度；背景防停顯示電池狀態。"
+  "versionCode": 24,
+  "versionName": "1.5.8",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.8/PikminBloomGPS-v1.5.8.apk",
+  "notes": "背景防停教學更新：移除三星休眠/深度休眠清單；看門狗改精確鬧鐘。"
 }
