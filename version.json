@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "1.5.9",
-  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.5.9/PikminBloomGPS-v1.5.9.apk",
-  "notes": "修正真實位置、步數上限即時生效、全程式預設18.8、設定自動保存、用字整理。"
+  "versionCode": 26,
+  "versionName": "1.6.0",
+  "apkUrl": "https://github.com/v3vvhk-collab/pikmin-bloom-gps-updates/releases/download/v1.6.0/PikminBloomGPS-v1.6.0.apk",
+  "notes": "速度設定重置為18.8，移除5速選項。"
 }
